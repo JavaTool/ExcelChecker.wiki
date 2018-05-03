@@ -1,6 +1,6 @@
 Welcome to the ExcelChecker wiki!
 
-# 最新发布 1.0.1
+# 最新发布 2.0.0
 [下载](https://github.com/JavaTool/ExcelChecker/raw/release/excel-2.0.0-release.zip)<br>
 [开发指南](https://github.com/JavaTool/ExcelChecker/wiki/2.0.0-%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 
